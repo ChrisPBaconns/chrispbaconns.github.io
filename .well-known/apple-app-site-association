@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XP95F25VKL.com.chrispbaconns.partyqueue"],
+        "components": [
+          { "/": "/party/", "?": { "code": "*" } },
+          { "/": "/party/", "?": { "host": "*" } },
+          { "/": "/party/index.html", "?": { "code": "*" } },
+          { "/": "/party/index.html", "?": { "host": "*" } }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": ["XP95F25VKL.com.chrispbaconns.partyqueue"] }
+}
